@@ -72,15 +72,24 @@ DeepL is an AI-powered translation service that delivers high-quality machine tr
 
 Everything profiled for DeepL is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/deepl/](https://apis.io/providers/deepl/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (16)
 
 - [DeepL Voice API](https://apis.io/apis/deepl/deepl-voice-api/) — The DeepL Voice API provides real-time speech transcription and translation. A POST to /v3/voice/realtime issues an ephemeral token and WebSocket streaming…
-- [DeepL Documents API](https://apis.io/apis/deepl/deepl-documents-api/) — The Documents API from DeepL — 3 operation(s) for documents.
-- [DeepL Glossaries API](https://apis.io/apis/deepl/deepl-glossaries-api/) — The Glossaries API from DeepL — 4 operation(s) for glossaries.
-- [DeepL Languages API](https://apis.io/apis/deepl/deepl-languages-api/) — The Languages API from DeepL — 1 operation(s) for languages.
-- [DeepL Translate API](https://apis.io/apis/deepl/deepl-translate-api/) — The Translate API from DeepL — 1 operation(s) for translate.
-- [DeepL Usage API](https://apis.io/apis/deepl/deepl-usage-api/) — The Usage API from DeepL — 1 operation(s) for usage.
-- [DeepL Write API](https://apis.io/apis/deepl/deepl-write-api/) — The Write API from DeepL — 1 operation(s) for write.
+- [DeepL Admin API](https://apis.io/apis/deepl/deepl-adminapi-api/) — Endpoints for organization administrators to manage API keys and retrieve usage analytics.
+- [DeepL Correct Text API](https://apis.io/apis/deepl/deepl-correcttext-api/) — The `correct` endpoint fixes spelling and grammar errors without broader rephrasing. Use it when you want a minimal-change correction pass rather than the…
+- [DeepL Manage Glossaries API](https://apis.io/apis/deepl/deepl-manageglossaries-api/) — Please note that this is the spec for the (old) v2 glossary endpoint. We recommend users switch to the newer v3 glossary endpoints, which support…
+- [DeepL Manage Multilingual Glossaries API](https://apis.io/apis/deepl/deepl-managemultilingualglossaries-api/) — The *glossary* functions allow you to create, inspect, edit and delete glossaries. Glossaries created with the glossary function can be used in translate…
+- [DeepL Manage Spoken Terms API](https://apis.io/apis/deepl/deepl-managespokenterms-api/) — The *Spoken Terms* functions allow you to create, inspect, edit and delete Spoken Terms collections. Spoken Terms improve speech recognition in the Voice…
+- [DeepL Meta Information API](https://apis.io/apis/deepl/deepl-metainformation-api/) — Information about API usage and value ranges
+- [DeepL Quality Evaluation API](https://apis.io/apis/deepl/deepl-qualityevaluation-api/) — **Beta.** Retrieve a quality evaluation report for a document DeepL has translated. Reports are requested with `enable_quality_evaluation` on `POST…
+- [DeepL Rephrase Text API](https://apis.io/apis/deepl/deepl-rephrasetext-api/) — The `rephrase` endpoint is used to make corrections and adjustments to texts based on style or tone.
+- [DeepL Style Rules API](https://apis.io/apis/deepl/deepl-style-rules-api/) — The Style Rules API from DeepL — 5 operation(s) for style rules.
+- [DeepL Translate Documents API](https://apis.io/apis/deepl/deepl-translatedocuments-api/) — The document translation API allows you to translate whole documents and supports the following file types and extensions: * `docx` - Microsoft Word…
+- [DeepL Translate Text API](https://apis.io/apis/deepl/deepl-translatetext-api/) — The text-translation API currently consists of a single endpoint, `translate`, which is described below.
+- [DeepL Translation Memories API](https://apis.io/apis/deepl/deepl-translationmemories-api/) — The translation memory endpoints allow you to manage your account's translation memories, used to store and reuse previously created translations. You can…
+- [DeepL Voice API](https://apis.io/apis/deepl/deepl-voiceapi-api/) — The Voice API provides real-time voice transcription and translation services. Use a two-step flow: first request a streaming URL via REST, then establish a…
+- [DeepL Voice Translate Job API](https://apis.io/apis/deepl/deepl-voicetranslatejob-api/) — **Alpha.** Async voice translation jobs. This API may change without notice.
+- [DeepL Manage Style Profiles API](https://apis.io/apis/deepl/deepl-managestyleprofiles-api/) — The style profile endpoints allow you to create, inspect, edit and delete style profiles. A style profile bundles glossaries, style rule lists and…
 
 ### Published properties
 
@@ -108,14 +117,21 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Deepl Agentic Access](https://apis.io/agentic-access/deepl/deepl-agentic-access/)
+- [DeepL Agentic Access](https://apis.io/agentic-access/deepl/deepl-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [ConfiguredRules](https://apis.io/schemas/deepl/deepl-configured-rules/)
 - [DeepL Glossary](https://apis.io/schemas/deepl/deepl-glossary/)
+- [StyleProfile](https://apis.io/schemas/deepl/deepl-style-profile/)
 - [DeepL Translation](https://apis.io/schemas/deepl/deepl-translation/)
+- [TranslationMemoryJob](https://apis.io/schemas/deepl/deepl-translation-memory-job/)
+- [UsageResponse](https://apis.io/schemas/deepl/deepl-usage-response/)
+- [VoiceSession](https://apis.io/schemas/deepl/deepl-voice-session/)
+- [VoiceSourceMediaContentType](https://apis.io/schemas/deepl/deepl-voice-source-media-content-type/)
+- [VoiceTargetMediaContentType](https://apis.io/schemas/deepl/deepl-voice-target-media-content-type/)
 
 #### JSON-LD (1)
 
@@ -149,40 +165,62 @@ Postman and Open Collection request collections.
 - [DeepL Translation Documents Voice API](https://apis.io/collections/deepl/postman-deepl-voice-api/)
 - [DeepL Translation Documents Write API](https://apis.io/collections/deepl/postman-deepl-write-api/)
 
-#### Governance rules (3)
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [DeepL Adminapi Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-adminapi-api-phrasing-overlay/)
+- [DeepL Correcttext Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-correcttext-api-phrasing-overlay/)
+- [DeepL Manageglossaries Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-manageglossaries-api-phrasing-overlay/)
+- [DeepL Managemultilingualglossaries Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-managemultilingualglossaries-api-phrasing-overlay/)
+- [DeepL Managespokenterms Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-managespokenterms-api-phrasing-overlay/)
+- [DeepL Metainformation Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-metainformation-api-phrasing-overlay/)
+- [DeepL Qualityevaluation Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-qualityevaluation-api-phrasing-overlay/)
+- [DeepL Rephrasetext Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-rephrasetext-api-phrasing-overlay/)
+- [DeepL Style Rules Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-style-rules-api-phrasing-overlay/)
+- [DeepL Translatedocuments Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-translatedocuments-api-phrasing-overlay/)
+- [DeepL Translatetext Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-translatetext-api-phrasing-overlay/)
+- [DeepL Translationmemories Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-translationmemories-api-phrasing-overlay/)
+- [DeepL Voice Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-voice-api-phrasing-overlay/)
+- [DeepL Voiceapi Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-voiceapi-api-phrasing-overlay/)
+- [DeepL Voicetranslatejob Api Phrasing Overlay](https://apis.io/overlays/deepl/deepl-voicetranslatejob-api-phrasing-overlay/)
+
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [DeepL — asyncapi rules](https://apis.io/rules/deepl/deepl-asyncapi-spectral-rules/)
 - [DeepL — jsonschema rules](https://apis.io/rules/deepl/deepl-jsonschema-spectral-rules/)
+- [DeepL API Rules](https://apis.io/rules/deepl/deepl-rules/)
 - [DeepL — translation api rules](https://apis.io/rules/deepl/deepl-translation-api-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Deepl Authentication](https://apis.io/security/deepl/deepl-authentication/)
-- [Deepl Domain Security](https://apis.io/security/deepl/deepl-domain-security/)
-- [Deepl Trust Center](https://apis.io/security/deepl/deepl-trust-center/)
-- [Deepl Vulnerability Disclosure](https://apis.io/security/deepl/deepl-vulnerability-disclosure/)
+- [DeepL Authentication](https://apis.io/security/deepl/deepl-authentication/)
+- [DeepL Domain Security](https://apis.io/security/deepl/deepl-domain-security/)
+- [DeepL Trust Center](https://apis.io/security/deepl/deepl-trust-center/)
+- [DeepL Vulnerability Disclosure](https://apis.io/security/deepl/deepl-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Deepl Plans Pricing](https://apis.io/plans/deepl/deepl-plans-pricing/)
+- [DeepL Plans Pricing](https://apis.io/plans/deepl/deepl-plans-pricing/)
+- [DeepL Price Estimates](https://apis.io/plans/deepl/deepl-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Deepl Rate Limits](https://apis.io/rate-limits/deepl/deepl-rate-limits/)
+- [DeepL Rate Limits](https://apis.io/rate-limits/deepl/deepl-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Deepl Finops](https://apis.io/finops/deepl/deepl-finops/)
+- [DeepL Finops](https://apis.io/finops/deepl/deepl-finops/)
 
 ## Where to find this API
 
@@ -190,25 +228,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.deepl.com/)
 - [Documentation](https://developers.deepl.com/docs)
+- [Getting started](https://developers.deepl.com/docs/getting-started/quickstart)
+- [API reference](https://developers.deepl.com/api-reference/translate/request-translation)
 - [Pricing](https://www.deepl.com/pro)
+- [Sign up](https://www.deepl.com/en/signup?cta=checkout&is_api=true&productId=api-developer)
+- [Support](https://support.deepl.com/hc/en-us)
 - [Blog](https://www.deepl.com/en/blog/rss.xml)
+- [Security](https://dee.pl/vuln-policy)
+- [Compliance](https://deepl.safebase.us/)
 - [Terms of service](https://www.deepl.com/pro-license)
 - [Privacy policy](https://www.deepl.com/privacy)
+- [GitHub](https://github.com/DeepL)
 
 ## API Evangelist rating
 
-**Kin Score 51.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 69.9 |
+| Contract quality | 76.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 18.4 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 48.8 |
-| Access clarity | 47.4 |
+| Access clarity | 83.0 |
 
-**Agent readiness 36.4** — agent-ready
+**Agent readiness 36.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -221,7 +266,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -233,6 +278,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
 
