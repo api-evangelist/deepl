@@ -72,7 +72,7 @@ DeepL is an AI-powered translation service that delivers high-quality machine tr
 
 Everything profiled for DeepL is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/deepl/](https://apis.io/providers/deepl/)** — or go straight to one of the APIs or properties below.
 
-### APIs (16)
+### APIs (17)
 
 - [DeepL Voice API](https://apis.io/apis/deepl/deepl-voice-api/) — The DeepL Voice API provides real-time speech transcription and translation. A POST to /v3/voice/realtime issues an ephemeral token and WebSocket streaming…
 - [DeepL Admin API](https://apis.io/apis/deepl/deepl-adminapi-api/) — Endpoints for organization administrators to manage API keys and retrieve usage analytics.
@@ -90,6 +90,7 @@ Everything profiled for DeepL is published on APIs.io rather than in this reposi
 - [DeepL Voice API](https://apis.io/apis/deepl/deepl-voiceapi-api/) — The Voice API provides real-time voice transcription and translation services. Use a two-step flow: first request a streaming URL via REST, then establish a…
 - [DeepL Voice Translate Job API](https://apis.io/apis/deepl/deepl-voicetranslatejob-api/) — **Alpha.** Async voice translation jobs. This API may change without notice.
 - [DeepL Manage Style Profiles API](https://apis.io/apis/deepl/deepl-managestyleprofiles-api/) — The style profile endpoints allow you to create, inspect, edit and delete style profiles. A style profile bundles glossaries, style rule lists and…
+- [DeepL Example Documents API](https://apis.io/apis/deepl/deepl-exampledocuments-api/) — The example document endpoints allow you to manage your account's example documents. An example document is a document written in the language you translate…
 
 ### Published properties
 
